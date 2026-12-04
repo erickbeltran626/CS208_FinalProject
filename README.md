@@ -26,3 +26,8 @@ Photographs used in this project were sourced from Pexels and Unsplash.
 - Downtown Donuts Brand Guidelines - Provided logo, color palette, and typography.
 - Downtown Donuts Menu PDF - Provided menu items, descriptions, prices, and business information.
 - CS208 Final Project Instructions - Project requirements and client brief.
+
+### Developer Resources
+
+- [Google Fonts - Montserrat](https://fonts.google.com/specimen/Montserrat)
+- [Google Fonts - Italianno](https://fonts.google.com/specimen/Italianno)
