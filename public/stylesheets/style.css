@@ -414,6 +414,20 @@ img {
   display: block;
 }
 
+/* Adjusting image for Other Drinks */
+.drinks-section .menu-image {
+  position: relative;
+  overflow: hidden;
+}
+
+.drinks-section .menu-image img {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 60%;
+}
+
 .menu-content {
   width: 60%;
   padding: 40px 5%;
@@ -530,4 +544,22 @@ img {
   .coffee-table p {
     font-size: 12px;
   }
+}
+
+/* Breakfast menu */
+.breakfast {
+  background-color: var(--dark-green);
+  color: var(--seasalt);
+  padding: 50px 5%;
+}
+
+.breakfast h2 {
+  font-size: 32px;
+  text-align: center;
+  margin-top: 0;
+}
+
+.breakfast-list {
+  max-width: 700px;
+  margin: 30px auto 0;
 }
