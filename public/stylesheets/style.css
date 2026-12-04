@@ -117,3 +117,23 @@ img {
   background-color: var(--seasalt);
   color: var(--black);
 }
+
+/* Mobile section */
+@media (max-width: 768px) {
+  .primary {
+    flex-direction: column;
+  }
+
+  .primary-text,
+  .primary-image {
+    width: 100%;
+  }
+
+  .primary h1 {
+    font-size: 36px;
+  }
+
+  .primary-image img {
+    height: 350px;
+  }
+}
