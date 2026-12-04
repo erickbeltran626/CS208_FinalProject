@@ -32,3 +32,33 @@ img {
   max-width: 100%;
   height: auto;
 }
+
+/*Navigation*/
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: var(--dark-green);
+  padding: 20px 5%;
+  border-bottom: 2px solid var(--saffron);
+}
+
+.brand {
+  font-family: 'Italianno', cursive;
+  font-size: 36px;
+  color: var(--saffron);
+}
+
+.nav-links {
+  display: flex;
+  gap: 30px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  color: var(--seasalt);
+}
+
+.nav-links a:hover,
+.nav-links a:focus-visible {
+  color: var(--saffron);
+}
