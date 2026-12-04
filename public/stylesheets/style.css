@@ -268,3 +268,42 @@ img {
     font-size: 28px;
   }
 }
+
+/* Online ordering section */
+.ordering {
+  padding: 60px 5%;
+  text-align: center;
+}
+
+.ordering h2 {
+  font-size: 32px;
+}
+
+.ordering-links {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin-top: 30px;
+}
+
+.ordering-links a {
+  background-color: var(--dark-green);
+  color: var(--seasalt);
+  border: 2px solid var(--dark-green);
+  padding: 15px 25px;
+  width: 180px;
+}
+
+.ordering-links a:hover,
+.ordering-links a:focus-visible {
+  background-color: var(--seasalt);
+  color: var(--black);
+}
+
+/* Mobile ordering section */
+@media (max-width: 768px) {
+  .ordering-links {
+    flex-direction: column;
+    align-items: center;
+  }
+}
