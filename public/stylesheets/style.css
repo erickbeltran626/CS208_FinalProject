@@ -563,3 +563,41 @@ img {
   max-width: 700px;
   margin: 30px auto 0;
 }
+
+/* About Us page */
+.about-values {
+  padding: 60px 5%;
+  text-align: center;
+}
+
+.about-values h2 {
+  font-size: 32px;
+}
+
+.values-list {
+  display: flex;
+  gap: 40px;
+  margin: 40px 0;
+}
+
+.value {
+  flex: 1;
+  padding: 20px;
+  border-top: 2px solid var(--saffron);
+}
+
+.value h3 {
+  font-size: 24px;
+}
+
+.value p {
+  line-height: 1.6;
+}
+
+/* Mobile About Us page */
+@media (max-width: 768px) {
+  .values-list {
+    flex-direction: column;
+    gap: 20px;
+  }
+}

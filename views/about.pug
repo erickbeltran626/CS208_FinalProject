@@ -1,5 +1,35 @@
 extends layout
 
 block content
-  h1 About Us
-  p Family-owned since 1992.
+  section.menu-heading
+    h1 About Us
+    .section-divider
+    p A downtown tradition since 1992.
+
+  section.story
+    .story-image
+      img(src='/images/AboutUs.jpg', alt='Powdered donut and coffee on a wooden table')
+
+    .story-text
+      h2 Our Story
+      p Downtown Donuts is a family-owned donut and coffee shop that has been serving the downtown community since 1992.
+      p Our goal is simple: to bring people together over freshly made donuts and a good cup of coffee.
+
+  section.about-values
+    h2 What Makes Us Different
+    .section-divider
+
+    .values-list
+      article.value
+        h3 Family-Owned
+        p Serving our community since 1992.
+
+      article.value
+        h3 Made Fresh
+        p Handcrafted donuts prepared fresh every morning.
+
+      article.value
+        h3 Locally Roasted
+        p Fresh coffee made with locally roasted beans.
+
+    a.menu-button(href='/menu') Explore Our Menu
