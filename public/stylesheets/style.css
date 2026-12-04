@@ -203,3 +203,68 @@ img {
     height: 250px;
   }
 }
+
+/* Our story section */
+.story {
+  display: flex;
+  background-color: var(--dark-green);
+  color: var(--seasalt);
+}
+
+.story-image {
+  width: 50%;
+}
+
+.story-image img {
+  width: 100%;
+  height: 100%;
+  min-height: 350px;
+  object-fit: cover;
+  display: block;
+}
+
+.story-text {
+  width: 50%;
+  padding: 60px 5%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+.story-subtitle {
+  color: var(--saffron);
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  font-size: 14px;
+}
+
+.story h2 {
+  font-size: 36px;
+  margin: 15px 0;
+}
+
+.story-text p {
+  line-height: 1.6;
+}
+
+/* Mobile story section */
+@media (max-width: 768px) {
+  .story {
+    flex-direction: column;
+  }
+
+  .story-image,
+  .story-text {
+    width: 100%;
+  }
+
+  .story-image img {
+    height: 300px;
+    min-height: 0;
+  }
+
+  .story h2 {
+    font-size: 28px;
+  }
+}
