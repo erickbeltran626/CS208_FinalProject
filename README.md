@@ -31,3 +31,6 @@ Photographs used in this project were sourced from Pexels and Unsplash.
 
 - [Google Fonts - Montserrat](https://fonts.google.com/specimen/Montserrat)
 - [Google Fonts - Italianno](https://fonts.google.com/specimen/Italianno)
+- ChatGPT (OpenAI) - Used for Extracting and cleaning
+  up the original logos from the provided Brand Guidelines PDF.
+  No AI-generated imagery was used.

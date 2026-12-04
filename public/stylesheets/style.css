@@ -43,10 +43,10 @@ img {
   border-bottom: 2px solid var(--saffron);
 }
 
-.brand {
-  font-family: 'Italianno', cursive;
-  font-size: 36px;
-  color: var(--saffron);
+.brand img {
+  width: 200px;
+  height: auto;
+  display: block;
 }
 
 .nav-links {
@@ -61,6 +61,28 @@ img {
 .nav-links a:hover,
 .nav-links a:focus-visible {
   color: var(--saffron);
+}
+
+/* Mobile navigation */
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .brand img {
+    width: 110px;
+  }
+
+  .nav-links {
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+  }
+
+  .nav-links a {
+    font-size: 14px;
+  }
 }
 
 /* Primary section */
