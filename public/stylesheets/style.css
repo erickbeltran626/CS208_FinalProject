@@ -307,3 +307,57 @@ img {
     align-items: center;
   }
 }
+
+/* Shared footer */
+.footer {
+  background-color: var(--dark-green);
+  color: var(--seasalt);
+  padding: 40px 5% 20px;
+}
+
+.footer-columns {
+  display: flex;
+  justify-content: space-between;
+  gap: 30px;
+}
+
+.footer-columns > div {
+  flex: 1;
+}
+
+.footer-brand {
+  font-family: 'Italianno', cursive;
+  color: var(--saffron);
+  font-size: 36px;
+  margin: 0;
+}
+
+.footer h3 {
+  font-size: 20px;
+  margin-top: 0;
+}
+
+.footer p {
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.footer a:hover,
+.footer a:focus-visible {
+  color: var(--saffron);
+}
+
+.footer-bottom {
+  border-top: 1px solid var(--saffron);
+  margin-top: 30px;
+  padding-top: 15px;
+  text-align: center;
+}
+
+/* Mobile footer */
+@media (max-width: 768px) {
+  .footer-columns {
+    flex-direction: column;
+    text-align: center;
+  }
+}
