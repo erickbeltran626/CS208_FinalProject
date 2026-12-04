@@ -1,5 +1,173 @@
 extends layout
 
 block content
-  h1 Our Menu
-  p Explore our donuts, coffee, and more.
+  section.menu-heading
+    h1 Our Menu
+    .section-divider
+    p Handcrafted fresh every morning.
+
+  section.menu-section
+    .menu-image
+      img(src='/images/DonutsMenu.jpg', alt='Assorted chocolate and colorful frosted donuts')
+
+    .menu-content
+      h2 Signature Donuts
+      .section-divider
+
+      .menu-item
+        .menu-item-heading
+          h3 Classic Glazed
+          span $2.50
+        p Our legendary original – light, fluffy, and perfectly glazed
+
+      .menu-item
+        .menu-item-heading
+          h3 Maple Bacon Bar
+          span $3.75
+        p Rich maple glaze topped with crispy applewood bacon
+
+      .menu-item
+        .menu-item-heading
+          h3 Boston Cream
+          span $3.50
+        p Bavarian cream filling, dark chocolate ganache topping
+
+      .menu-item
+        .menu-item-heading
+          h3 Blueberry Cake
+          span $3.25
+        p Dense cake donut bursting with fresh blueberries
+
+      .menu-item
+        .menu-item-heading
+          h3 Cinnamon Sugar Twist
+          span $2.75
+        p Hand-twisted and tossed in cinnamon sugar
+
+      .menu-item
+        .menu-item-heading
+          h3 Strawberry Frosted
+          span $3.00
+        p Vanilla donut with strawberry glaze and rainbow sprinkles
+
+      .menu-item
+        .menu-item-heading
+          h3 Chocolate Old Fashioned
+          span $3.25
+        p Sour cream donut with rich chocolate glaze
+
+      .menu-item
+        .menu-item-heading
+          h3 Lemon Poppy Seed
+          span $3.50
+        p Bright lemon glaze with poppy seed crunch
+
+      .menu-item
+        .menu-item-heading
+          h3 Dulce de Leche
+          span $3.75
+        p Caramel cream filled, drizzled with dulce de leche
+
+      .menu-item
+        .menu-item-heading
+          h3 PB & J
+          span $3.75
+        p Peanut butter glaze with raspberry jam filling
+
+      .menu-item
+        .menu-item-heading
+          h3 Donut Holes
+        p Glazed, Chocolate, or Cinnamon Sugar
+        p Half Dozen $4.50 | Dozen $7.99
+        p Mix and match flavors!
+
+  section.menu-section.menu-reverse
+    .menu-image
+      img(src='/images/CoffeeMenu.jpg', alt='Fresh coffee with latte art surrounded by coffee beans')
+
+    .menu-content
+      h2 Coffee
+      p Locally roasted beans — Always fresh
+      .section-divider
+
+      table.coffee-table
+        thead
+          tr
+            th(scope='col') Coffee
+            th(scope='col') SM
+            th(scope='col') MD
+            th(scope='col') LG
+
+        tbody
+          tr
+            th(scope='row')
+              | Drip Coffee
+              p House blend or single origin
+            td $2.25
+            td $2.75
+            td $3.25
+
+          tr
+            th(scope='row')
+              | Cold Brew
+              p Slow-steeped 18 hours, smooth and bold
+            td $3.50
+            td $4.00
+            td $4.50
+
+          tr
+            th(scope='row')
+              | Espresso
+              p Double shot pulled to order
+            td $3.00
+            td —
+            td —
+
+          tr
+            th(scope='row')
+              | Americano
+              p Espresso and hot water, classic and clean
+            td $3.25
+            td $3.75
+            td $4.25
+
+          tr
+            th(scope='row')
+              | Latte
+              p Espresso with steamed milk, choice of milk
+            td $4.25
+            td $4.75
+            td $5.25
+
+          tr
+            th(scope='row')
+              | Cappuccino
+              p Equal parts espresso, steamed milk, foam
+            td $4.25
+            td $4.75
+            td $5.25
+
+          tr
+            th(scope='row')
+              | Mocha
+              p Espresso, chocolate, steamed milk, whipped cream
+            td $4.75
+            td $5.25
+            td $5.75
+
+          tr
+            th(scope='row')
+              | Vanilla Chai Latte
+              p Spiced chai with vanilla and steamed milk
+            td $4.50
+            td $5.00
+            td $5.50
+
+      .coffee-addons
+        h3 Add-ons
+        .section-divider
+        p Extra shot +$0.75
+        p Flavored syrup +$0.50
+        p Oat / Almond / Soy milk +$0.60
+        p Whipped cream +$0.50
+        p Cold foam +$0.75
