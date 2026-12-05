@@ -3,3 +3,4 @@ sudo apt update
 sudo apt install mariadb-server -y
 sudo service mariadb start
 sudo mysql_secure_installation
+sudo mariadb < "$(dirname "$0")/create_comments_table.sql"

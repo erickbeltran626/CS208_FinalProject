@@ -1,0 +1,11 @@
+CREATE DATABASE IF NOT EXISTS cs208demo;
+
+USE cs208demo;
+
+/* id - name - comments - date of creation */
+CREATE TABLE IF NOT EXISTS comments (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    name VARCHAR(50) NOT NULL,
+    comment VARCHAR(500) NOT NULL,
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
