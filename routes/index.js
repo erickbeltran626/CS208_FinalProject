@@ -16,9 +16,23 @@ router.get('/about', function(req, res) {
     res.render('about', { title: 'About Us | Downtown Donuts' });
 });
 
-/* Comments page */
+/* Get customer comments */
 router.get('/comments', function(req, res) {
-    res.render('comments', { title: 'Comments | Downtown Donuts' });
+    req.db.query('SELECT * FROM comments ORDER BY created_at DESC, id DESC;', (err, results) => {
+        if (err) {
+            console.error('Error fetching comments:', err);
+            return res.render('comments', {
+                title: 'Comments | Downtown Donuts',
+                comments: [],
+                error: 'Unable to load comments. Please try again later.'
+            });
+        }
+
+        res.render('comments', {
+            title: 'Comments | Downtown Donuts',
+            comments: results
+        });
+    });
 });
 
 module.exports = router;

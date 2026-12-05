@@ -671,3 +671,34 @@ img {
 .comments-list .section-divider {
   margin: 20px 0;
 }
+
+/* Displayed customer comments */
+.customer-comment {
+  padding: 20px 0;
+  border-bottom: 1px solid var(--saffron);
+  overflow-wrap: anywhere;
+}
+
+.comment-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+}
+
+.comment-heading h3 {
+  font-size: 18px;
+  margin: 0;
+}
+
+.comment-heading time {
+  font-size: 13px;
+}
+
+.customer-comment p {
+  line-height: 1.6;
+}
+
+.comment-error {
+  color: #A52626;
+}

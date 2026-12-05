@@ -26,4 +26,15 @@ block content
     .comments-list
       h2 Recent Comments
       .section-divider
-      p No comments yet. Be the first to share your experience!
+
+      if error
+        p.comment-error= error
+      else if comments.length === 0
+        p No comments yet. Be the first to share your experience!
+      else
+        each item in comments
+          article.customer-comment
+            .comment-heading
+              h3= item.name
+              time= item.created_at.toLocaleDateString('en-US')
+            p= item.comment
