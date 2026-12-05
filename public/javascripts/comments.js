@@ -30,10 +30,11 @@ form.addEventListener('submit', async function(event) {
 
         if (response.ok) {
             window.location.href = '/comments';
+        } else {
+            button.disabled = false;
         }
     } catch (error) {
         message.textContent = 'Unable to connect to the server. Please try again later.';
-    } finally {
         button.disabled = false;
     }
 });
