@@ -625,7 +625,7 @@ img {
   width: 100%;
   padding: 12px;
   font: inherit;
-  border: 1px solid #AAAAAA;
+  border: 1px solid #767676;
   background-color: var(--seasalt);
 }
 
@@ -727,4 +727,11 @@ img {
 
 .pagination span {
   font-size: 14px;
+}
+
+/* Keyboard accessibility */
+a:focus-visible,
+button:focus-visible {
+  outline: 3px solid var(--saffron);
+  outline-offset: 4px;
 }

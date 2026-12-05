@@ -15,9 +15,9 @@ block content
       input#name(type='text', name='name', placeholder='Your name', maxlength='50', required)
 
       label(for='comment') Comment
-      textarea#comment(name='comment', placeholder='Write your comment here...', maxlength='500', rows='5', required)
+      textarea#comment(name='comment', placeholder='Write your comment here...', maxlength='500', rows='5', required, aria-describedby='comment-limit')
 
-      p.comment-limit Maximum 500 characters
+      p#comment-limit.comment-limit Maximum 500 characters
 
       button.comment-button(type='submit') Submit Comment
 
