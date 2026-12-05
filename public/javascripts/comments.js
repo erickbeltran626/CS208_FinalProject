@@ -29,7 +29,7 @@ form.addEventListener('submit', async function(event) {
         message.textContent = data.message;
 
         if (response.ok) {
-            window.location.reload();
+            window.location.href = '/comments';
         }
     } catch (error) {
         message.textContent = 'Unable to connect to the server. Please try again later.';

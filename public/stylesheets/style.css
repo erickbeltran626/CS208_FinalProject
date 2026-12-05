@@ -702,3 +702,29 @@ img {
 .comment-error {
   color: #A52626;
 }
+
+/* Comment pagination */
+.pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  margin-top: 30px;
+}
+
+.pagination a {
+  background-color: var(--dark-green);
+  color: var(--seasalt);
+  border: 1px solid var(--dark-green);
+  padding: 10px 15px;
+}
+
+.pagination a:hover,
+.pagination a:focus-visible {
+  background-color: var(--seasalt);
+  color: var(--black);
+}
+
+.pagination span {
+  font-size: 14px;
+}

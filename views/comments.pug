@@ -39,4 +39,14 @@ block content
               time= item.created_at.toLocaleDateString('en-US')
             p= item.comment
 
+        if totalPages > 1
+          nav.pagination(aria-label='Comment pages')
+            if currentPage > 1
+              a(href='/comments?page=' + (currentPage - 1)) Previous
+
+            span Page #{currentPage} of #{totalPages}
+
+            if currentPage < totalPages
+              a(href='/comments?page=' + (currentPage + 1)) Next
+
   script(src='/javascripts/comments.js')

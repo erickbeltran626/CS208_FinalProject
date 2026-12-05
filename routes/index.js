@@ -18,9 +18,11 @@ router.get('/about', function(req, res) {
 
 /* Get customer comments */
 router.get('/comments', function(req, res) {
-    req.db.query('SELECT * FROM comments ORDER BY created_at DESC, id DESC;', (err, results) => {
+    const page = Math.max(1, parseInt(req.query.page) || 1);
+    const limit = 10;
+
+    req.db.query('SELECT COUNT(*) AS total FROM comments;', (err, results) => {
         if (err) {
-            console.error('Error fetching comments:', err);
             return res.render('comments', {
                 title: 'Comments | Downtown Donuts',
                 comments: [],
@@ -28,10 +30,30 @@ router.get('/comments', function(req, res) {
             });
         }
 
-        res.render('comments', {
-            title: 'Comments | Downtown Donuts',
-            comments: results
-        });
+        const totalPages = Math.max(1, Math.ceil(results[0].total / limit));
+        const currentPage = Math.min(page, totalPages);
+        const offset = (currentPage - 1) * limit;
+
+        req.db.query(
+            'SELECT * FROM comments ORDER BY created_at DESC, id DESC LIMIT ? OFFSET ?;',
+            [limit, offset],
+            (err, results) => {
+                if (err) {
+                    return res.render('comments', {
+                        title: 'Comments | Downtown Donuts',
+                        comments: [],
+                        error: 'Unable to load comments. Please try again later.'
+                    });
+                }
+
+                res.render('comments', {
+                    title: 'Comments | Downtown Donuts',
+                    comments: results,
+                    currentPage: currentPage,
+                    totalPages: totalPages
+                });
+            }
+        );
     });
 });
 
