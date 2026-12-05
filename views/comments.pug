@@ -1,5 +1,29 @@
 extends layout
 
 block content
-  h1 Customer Comments
-  p Share your experience with us.
+  section.menu-heading
+    h1 Customer Comments
+    .section-divider
+    p We'd love to hear from you.
+
+  section.comments-section
+    h2 Share your experience
+    p Tell us about your visit to Downtown Donuts.
+
+    form.comment-form(id='comment-form')
+      label(for='name') Name
+      input#name(type='text', name='name', placeholder='Your name', maxlength='50', required)
+
+      label(for='comment') Comment
+      textarea#comment(name='comment', placeholder='Write your comment here...', maxlength='500', rows='5', required)
+
+      p.comment-limit Maximum 500 characters
+
+      button.comment-button(type='submit') Submit Comment
+
+      p#comment-message(role='status')
+
+    .comments-list
+      h2 Recent Comments
+      .section-divider
+      p No comments yet. Be the first to share your experience!

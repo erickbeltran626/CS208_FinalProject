@@ -601,3 +601,73 @@ img {
     gap: 20px;
   }
 }
+
+/* Customer comments page */
+.comments-section {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 50px 5%;
+}
+
+.comments-section h2 {
+  font-size: 28px;
+}
+
+.comment-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 30px;
+}
+
+.comment-form input,
+.comment-form textarea {
+  width: 100%;
+  padding: 12px;
+  font: inherit;
+  border: 1px solid #AAAAAA;
+  background-color: var(--seasalt);
+}
+
+.comment-form textarea {
+  resize: vertical;
+}
+
+.comment-form input:focus,
+.comment-form textarea:focus {
+  outline: 2px solid var(--dark-green);
+}
+
+.comment-limit {
+  font-size: 12px;
+  margin: 0;
+}
+
+.comment-button {
+  align-self: flex-start;
+  background-color: var(--dark-green);
+  color: var(--seasalt);
+  border: 2px solid var(--dark-green);
+  padding: 15px 25px;
+  font: inherit;
+  cursor: pointer;
+}
+
+.comment-button:hover,
+.comment-button:focus-visible {
+  background-color: var(--seasalt);
+  color: var(--black);
+}
+
+.comment-button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.comments-list {
+  margin-top: 50px;
+}
+
+.comments-list .section-divider {
+  margin: 20px 0;
+}
